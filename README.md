@@ -2,6 +2,13 @@
 
 Welcome to your new professional portfolio! This is a dynamic, fully-frontend web application that allows you to beautifully showcase your skills in App Development, Web Development, and Trading Bot Development. 
 
+## Live Portfolio Website
+
+You can visit my professional portfolio using the link below:
+
+[View My Portfolio](https://portfolio-blue-one-061uxx6n9v.vercel.app/)
+
+
 ## How to View Locally
 You can simply double-click `index.html` to open it in your browser. 
 Alternatively, for the best experience, run a local server:
